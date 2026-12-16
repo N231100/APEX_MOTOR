@@ -1,0 +1,315 @@
+            .heading{
+                display: flex;
+                background-color:#3D4B28;
+                font-family:'Times New Roman', Times, serif;
+                font-size: 27px;
+                color:#F5F5DC;
+                height:45px;
+                text-align: center;
+                padding-top: 15px;
+                border-radius: 150px;
+                justify-content: center;
+                margin-left: 200px;
+                margin-right: 200px;
+                margin-bottom: 0px;
+
+            }
+            .punch-line{
+                background-color:black;
+                height: 30px;
+                margin-left: 250px;
+                margin-right: 250px;
+                margin-top: 5px;
+                border-radius: 50px;
+                color: rgb(12, 164, 184);
+                justify-content: center;
+                padding-top: 10px;
+                padding-bottom: 5px;
+                font-family:serif;
+                font-size: small;
+
+            }
+                .search-bar {
+                display: flex;
+                align-items: center;
+                width: 300px;
+                border: 1px solid #ccc;
+                border-radius: 25px;
+                padding: 5px 15px;
+                background-color: #fff;
+                margin-left: 475px;
+            
+            }
+
+                .search-bar:focus-within {
+                border-color: #007bff;
+                box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+            }
+
+                .search-bar input {
+                flex: 1;
+                border: none;
+                outline: none;
+                font-size: 16px;
+                background: transparent;
+            }
+
+                .search-bar button {
+                border: none;
+                background: transparent;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                color: #555;
+                padding: 0;
+            }
+
+                .search-bar button:hover {
+                color: #000;
+            }
+            .menu{
+                background-color: blanchedalmond;
+                margin-right: 900px;
+                border-radius: 25px;
+                
+            }
+            .bordered-block {
+                border: 2px solid #997979; /* Thickness, style, and color */
+                padding: 15px;             /* Space inside the border */
+                margin: 10px 0;            /* Space outside the border */
+                width: 300px;
+                border-radius: 20px;
+                box-shadow: 0px,8px,10px,rgba(255, 255, 255, 0.3);
+
+            }
+            ul{
+                padding-left: 150px;
+            }
+            .image{
+                overflow: hidden;
+                background-color: #000; 
+                color: antiquewhite;
+                height: 300px;
+                
+                border-color: #000;
+                border-width: 5px;
+                border-radius: 50px;
+                box-shadow: 0px,8px,10px,rgba(255, 255, 255, 0.3);
+
+
+            }
+            .car{
+                width:420px;
+                height:300px;
+            }
+            .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      background-color:#220000;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Brand Logo */
+    .logo {
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: #e11d48; /* Racing red accent */
+    }
+
+    /* Navigation Links */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 45px;
+    }
+
+    .nav-links a {
+      color: #d1d5db;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      position: relative;
+      padding-bottom: 5px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    /* Sleek animated underline on hover */
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background-color: #e11d48;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Action Button */
+    .nav-cta {
+      background-color: #e11d48;
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: background-color 0.3s ease;
+    }
+
+    .nav-cta:hover {
+      background-color: #be123c;
+    }
+    /* --- FOOTER STYLES --- */
+    .footer {
+      background-color: #370505;
+      color: #9ca3af;
+      padding: 60px 60px 25px;
+      border-top: 1px solid #222;
+      margin-top: 80px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: 2fr 1.5fr 1.5fr;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+
+    /* Column 1: Brand Info & Social Links */
+    .footer-brand h2 {
+      color: #ffffff;
+      font-size: 24px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .footer-brand h2 span {
+      color: #e11d48; /* Racing red accent */
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 350px;
+      margin-bottom: 20px;
+    }
+
+    /* Social Media Pills */
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-links a {
+      background-color: #18181b;
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 20px;
+      border: 1px solid #27272a;
+      transition: all 0.3s ease;
+    }
+
+    .social-links a:hover {
+      background-color: #e11d48;
+      border-color: #e11d48;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    /* Column Headings */
+    .footer-col h3 {
+      color: #ffffff;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    /* Quick Links */
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: #9ca3af;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #e11d48;
+    }
+
+    /* Contact Info */
+    .contact-info p {
+      font-size: 14px;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .contact-info strong {
+      color: #e5e7eb;
+    }
+
+    /* Bottom Copyright Bar */
+    .footer-bottom {
+      border-top: 1px solid #1f2937;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    /* Responsive adjustment for smaller screens */
+    @media (max-width: 768px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+      }
+      .footer {
+        padding: 40px 25px 20px;
+      }
+    }
+     body {
+      min-height: 100vh;        /* CHANGED (Line 14): Forces body to fill full screen height */
+      display: flex;            /* CHANGED (Line 15): Enables flex layout */
+      flex-direction: column;   /* CHANGED (Line 16): Stacks page sections vertically */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #370505;
+      color: #fff;
+    }
