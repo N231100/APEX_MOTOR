@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | APEX MOTORS</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0b;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #111;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .logo span {
+            color: #d4af37;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 22px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #d4af37;
+        }
+        /* TEST DRIVE */
+        .nav-cta {
+            background: #d4af37;
+            color: black !important;
+            padding: 12px 20px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        /* HERO SECTION */
+
+        .about-hero {
+            height: 75vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)),
+            url("images/about-car.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10%;
+        }
+
+        .about-hero h1 {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .about-hero span {
+            color: #d4af37;
+        }
+
+        .about-hero p {
+            font-size: 18px;
+            color: #ddd;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        /* ABOUT SECTION */
+
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            padding: 100px 10%;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 38px;
+            margin-bottom: 25px;
+        }
+
+        .about-text h2 span {
+            color: #d4af37;
+        }
+
+        .about-text p {
+            color: #bbb;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* MISSION AND VISION */
+
+        .mission-section {
+            background: #151515;
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .mission-section h2 {
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .mission-container {
+            display: flex;
+            gap: 30px;
+        }
+
+        .mission-card {
+            flex: 1;
+            padding: 40px 25px;
+            background: #202020;
+            border: 1px solid #333;
+            border-radius: 10px;
+        }
+
+        .mission-card h3 {
+            color: #d4af37;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .mission-card p {
+            color: #bbb;
+            line-height: 1.7;
+        }
+
+        /* WHY CHOOSE US */
+
+        .choose-section {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .choose-section h2 {
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .choose-container {
+            display: flex;
+            gap: 25px;
+        }
+
+        .choose-card {
+            flex: 1;
+            padding: 35px 20px;
+            border: 1px solid #333;
+            border-radius: 10px;
+            background: #151515;
+        }
+
+        .choose-card h3 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .choose-card p {
+            color: #bbb;
+            line-height: 1.6;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 30px;
+            color: #888;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .navbar a {
+                margin: 8px;
+            }
+
+            .about-hero h1 {
+                font-size: 40px;
+            }
+
+            .about-section {
+                flex-direction: column;
+            }
+
+            .mission-container,
+            .choose-container {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            APEX<span>MOTORS</span>
+        </div>
+
+        <div>
+            <a href="index.html">Home</a>
+            
+            <a href="models.html">Models</a>
+            <a href="contact.html">Contact</a>
+            <a href="aboutus.html">About</a>
+        </div>
+         <a href="contact.html" class="nav-cta">Test Drive</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="about-hero">
+
+        <h1>ABOUT <span>APEX</span></h1>
+
+        <p>
+            Experience the perfect combination of luxury,
+            performance and innovation.
+            Discover the story behind APEX MOTORS.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section">
+
+        <div class="about-text">
+
+            <h2>Who <span>We Are</span></h2>
+
+            <p>
+                Welcome to APEX MOTORS, where automotive
+                excellence meets extraordinary design.
+            </p>
+
+            <p>
+                We believe that a car is more than just a
+                vehicle. It represents freedom, passion,
+                technology and the thrill of driving.
+            </p>
+
+            <p>
+                Our goal is to bring together outstanding
+                automotive design, advanced engineering
+                and premium driving experiences.
+            </p>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="image\APEX.jpg"
+                 alt="APEX Motors luxury car">
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION AND VISION -->
+
+    <section class="mission-section">
+
+        <h2>Our Mission & Vision</h2>
+
+        <div class="mission-container">
+
+            <div class="mission-card">
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To deliver exceptional automotive
+                    experiences through innovation,
+                    performance and outstanding design.
+                </p>
+
+            </div>
+
+            <div class="mission-card">
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To create a future where technology,
+                    sustainability and luxury come together
+                    to redefine the driving experience.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="choose-section">
+
+        <h2>Why Choose APEX?</h2>
+
+        <div class="choose-container">
+
+            <div class="choose-card">
+
+                <h3>Premium Design</h3>
+
+                <p>
+                    Experience stunning automotive
+                    designs with attention to detail.
+                </p>
+
+            </div>
+
+            <div class="choose-card">
+
+                <h3>Performance</h3>
+
+                <p>
+                    Discover powerful engineering
+                    and an extraordinary driving experience.
+                </p>
+
+            </div>
+
+            <div class="choose-card">
+
+                <h3>Innovation</h3>
+
+                <p>
+                    Explore modern technology and
+                    next-generation automotive features.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 <span>APEX MOTORS</span>.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

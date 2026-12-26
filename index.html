@@ -1,121 +1,546 @@
-<!doctype html>
-<html>
-    <head>
-        <title>
-            APEXMOTORS
-        </title>
-           <link rel="stylesheet" href="CSS/styles.css">
-    </head>
-    <body >
-    <div>
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <nav class="navbar">
-    <a href="#" class="logo">APEX<span>MOTORS</span></a>
+    <title>APEX MOTORS | Luxury Car Collection</title>
 
-    <ul class="nav-links">
-      <li><a href="#models">Models</a></li>
-      <li><a href="#electric">Electric</a></li>
-      <li><a href="#performance">Performance</a></li>
-      <li><a href="#dealers">Dealers</a></li>
-      <li><a href="#About us">About us</a></li>
-    
-    </ul>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
 
-    <a href="#test-drive" class="nav-cta">Test Drive</a>
-  </nav>
+<body>
 
+    <!-- NAVBAR -->
 
-  </div>
-  <hr>
-
-    <div style="display:grid;gap: 40px;grid-template-columns: 1fr 1fr 1fr;row-gap: 100px;">
-          
-
-    <div class="image">
-        <img src="imgs/car1.webp" class="car" alt="Car 1">
-    </div>
-
-    <div class="image">
-        <img src="imgs/vintage1.jpeg" class="car" alt="Car 2">
-    </div>
-
-    <div class="image">
-        <img src="imgs/image2.jpg" class="car" alt="Car 3">
-    </div>
-
-    <div class="image">
-        <img src="imgs/imm.jpg" class="car" alt="Car 4">
-    </div>
-
-    <div class="image">
-        <img src="imgs/vintage2.jfif" class="car" alt="Car 5">
-    </div>
-
-    <div class="image">
-        <img src="imgs/car3.jfif" class="car" alt="Car 6">
-    </div>
-
-    <div class="image">
-        <img src="imgs/car%205.jfif" class="car" alt="Car 7">
-    </div>
-
-    <div class="image">
-        <img src="imgs/vintage7.jpg" class="car" alt="Car 8">
-    </div>
-
-    <div class="image">
-        <img src="imgs/vintage6.jpg" class="car" alt="Car 9">
-    </div>
-
-</div>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="image\logo.png" alt="APEX Logo">
+            </a>
         </div>
-        <hr>
-          <footer class="footer">
-    <div class="footer-container">
-      
-      <!-- Brand Info & Socials -->
-      <div class="footer-brand">
-        <h2>APEX<span>MOTORS</span></h2>
-        <p>Engineering precision performance, luxury, and next-generation electric mobility for drivers who demand the extraordinary.</p>
-        
-        <div class="social-links">
-          <a href="https://twitter.com" target="_blank" rel="noopener">Twitter / X</a>
-          <a href="https://wikipedia.org" target="_blank" rel="noopener">Wikipedia</a>
-          <a href="https://wa.me" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </div>
 
-      <!-- Quick Links -->
-      <div class="footer-col">
-        <h3>Explore</h3>
-        <ul class="footer-links">
-          <li><a href="#models">All Models</a></li>
-          <li><a href="#electric">Electric Series</a></li>
-          <li><a href="#test-drive">Book a Test Drive</a></li>
-          <li><a href="#dealers">Find a Showroom</a></li>
-          <li><a href="#privacy">Privacy Policy</a></li>
+        <a href="index.html" class="logo">
+            APEX<span>MOTORS</span>
+        </a>
+
+        <ul class="nav-links">
+            <a href="index.html">Home</a>
+            <li><a href="models.html">Models</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="aboutus.html">About</a></li>
         </ul>
-      </div>
 
-      <!-- Contact Us -->
-      <div class="footer-col contact-info">
-        <h3>Contact Us</h3>
-        <p><strong>Headquarters:</strong> Plot 42, Auto Nagar, Vijayawada, AP, India</p>
-        <p><strong>Phone:</strong> +91 98765 43210</p>
-        <p><strong>Email:</strong> support@apexmotors.com</p>
-        <p><strong>Hours:</strong> Mon – Sat, 9:00 AM – 7:00 PM</p>
-      </div>
+        <a href="contact.html" class="nav-cta">Test Drive</a>
+
+    </nav>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO APEX MOTORS</p>
+        <h1>DRIVE YOUR <span>DREAMS</span></h1>
+        <p>Experience the perfect combination of luxury, power and performance.</p>
+        <a href="#models" class="explore-btn">Explore Collection</a>
+    </div>
+</section>
+
+
+<!-- Video Section -->
+<section class="video-section">
+
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="image\Apex Motors Cinematic Reveal.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-content">
+        <h1>EXPERIENCE THE THRILL</h1>
+        <p>Where power meets perfection.</p>
+    </div>
+
+</section>
+
+    <!-- INTERACTIVE CAR COLLECTION -->
+
+    <section class="models" id="models">
+
+        <h2>
+            EXPLORE OUR <span>COLLECTION</span>
+        </h2>
+
+        <p class="section-description">
+            Discover extraordinary machines built for extraordinary people.
+        </p>
+
+
+        <!-- SEARCH BAR -->
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your dream car..."
+        >
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active"
+                onclick="filterCars('all', this)">
+                All
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterCars('luxury', this)">
+                Luxury
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterCars('sports', this)">
+                Sports
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterCars('electric', this)">
+                Electric
+            </button>
+
+        </div>
+
+
+        <!-- CAR CARDS -->
+
+        <div class="car-container">
+
+
+            <div class="car-card" data-category="sports">
+
+                <img src="imgs/911.jpg" alt="Porsche 911">
+
+                <h3>Porsche 911</h3>
+
+                <p>Pure sports car performance.</p>
+
+                <button onclick="showDetails(
+                    'Porsche 911',
+                    'A legendary sports car combining speed, precision and timeless design.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+
+            <div class="car-card" data-category="luxury">
+
+                <img src="image\mazda.jpg.jfif" alt="Mercedes S-Class">
+
+                <h3>Mercedes S-Class</h3>
+
+                <p>Luxury beyond expectations.</p>
+
+                <button onclick="showDetails(
+                    'Mercedes S-Class',
+                    'Experience exceptional comfort, advanced technology and elegance.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+
+            <div class="car-card" data-category="luxury">
+
+                <img src="image\rr.jpg" alt="Range Rover">
+
+                <h3>Range Rover</h3>
+
+                <p>Luxury meets adventure.</p>
+
+                <button onclick="showDetails(
+                    'Range Rover',
+                    'A premium SUV designed for comfort and capability.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+
+            <div class="car-card" data-category="electric">
+
+                <img src="image\tesla.jpg.jfif" alt="Tesla Model S">
+
+                <h3>Tesla Model S</h3>
+
+                <p>The future of electric driving.</p>
+
+                <button onclick="showDetails(
+                    'Tesla Model S',
+                    'Discover electric performance with advanced technology.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+
+            <div class="car-card" data-category="sports">
+
+                <img src="image\bmw.jpg.jfif" alt="BMW M4">
+
+                <h3>BMW M4</h3>
+
+                <p>Engineered for adrenaline.</p>
+
+                <button onclick="showDetails(
+                    'BMW M4',
+                    'A powerful performance coupe built for driving enthusiasts.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+
+            <div class="car-card" data-category="sports">
+
+                <img src="image\ferari.jpg.jfif" alt="Ferrari 296">
+
+                <h3>Ferrari 296 GTB</h3>
+
+                <p>Italian engineering excellence.</p>
+
+                <button onclick="showDetails(
+                    'Ferrari 296 GTB',
+                    'A stunning sports car with hybrid performance and iconic Ferrari design.'
+                )">
+                    View Details
+                </button>
+
+            </div>
+
+        </div>
+
+        <p id="noResults">
+            No cars found. Try another search.
+        </p>
+
+    </section>
+
+
+
+   
+   
+
+
+    <!-- CAR DETAILS POPUP -->
+
+    <div id="carModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">
+                &times;
+            </span>
+
+            <h2 id="carName"></h2>
+
+            <p id="carDescription"></p>
+
+            <button onclick="closeModal()">
+                Close
+            </button>
+
+        </div>
 
     </div>
 
-    <!-- Copyright -->
-    <div class="footer-bottom">
-      <p>&copy; 2026 APEX MOTORS. All Rights Reserved. | Designed for Performance.</p>
-    </div>
-  </footer>
-  
-    </body>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND INFORMATION -->
+
+            <div class="footer-brand">
+
+                <h2>APEX<span>MOTORS</span></h2>
+
+                <p>
+                    Engineering precision performance, luxury,
+                    and next-generation electric mobility for
+                    drivers who demand the extraordinary.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://twitter.com"
+                       target="_blank" rel="noopener">
+                        Twitter / X
+                    </a>
+
+                    <a href="https://wikipedia.org"
+                       target="_blank" rel="noopener">
+                        Wikipedia
+                    </a>
+
+                    <a href="https://wa.me"
+                       target="_blank" rel="noopener">
+                        WhatsApp
+                    </a>
+
+                    <a href="https://instagram.com"
+                       target="_blank" rel="noopener">
+                        Instagram
+                    </a>
+
+                    <a href="https://youtube.com"
+                       target="_blank" rel="noopener">
+                        YouTube
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-col">
+
+                <h3>Explore</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#models">All Models</a></li>
+
+                    <li><a href="#gallery">Gallery</a></li>
+
+                    <li><a href="#test-drive">Book a Test Drive</a></li>
+
+                    <li><a href="aboutus.html">About Us</a></li>
+
+                    <li><a href="contact.html">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="footer-col contact-info">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    <strong>Headquarters:</strong>
+                    Plot 42, Auto Nagar, Vijayawada, AP, India
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    +91 98765 43210
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    support@apexmotors.com
+                </p>
+
+                <p>
+                    <strong>Hours:</strong>
+                    Mon – Sat, 9:00 AM – 7:00 PM
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 APEX MOTORS.
+                All Rights Reserved.
+                | Designed for Performance.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // FILTER CARS
+
+        function filterCars(category, button) {
+
+            let cars = document.querySelectorAll(".car-card");
+
+            let searchValue =
+                document.getElementById("searchInput").value.toLowerCase();
+
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            cars.forEach(car => {
+
+                let carName =
+                    car.querySelector("h3").textContent.toLowerCase();
+
+                let matchesCategory =
+                    category === "all" ||
+                    car.dataset.category === category;
+
+                let matchesSearch =
+                    carName.includes(searchValue);
+
+                car.style.display =
+                    matchesCategory && matchesSearch ? "block" : "none";
+
+            });
+
+            checkResults();
+
+        }
+
+
+
+        // SEARCH CARS
+
+        document.getElementById("searchInput").addEventListener(
+            "input",
+            function () {
+
+                let searchValue = this.value.toLowerCase();
+
+                let activeButton =
+                    document.querySelector(".filter-btn.active");
+
+                let category = activeButton
+                    ? activeButton.textContent.toLowerCase()
+                    : "all";
+
+                let cars = document.querySelectorAll(".car-card");
+
+                cars.forEach(car => {
+
+                    let carName =
+                        car.querySelector("h3").textContent.toLowerCase();
+
+                    let matchesSearch =
+                        carName.includes(searchValue);
+
+                    let matchesCategory =
+                        category === "all" ||
+                        car.dataset.category === category;
+
+                    car.style.display =
+                        matchesSearch && matchesCategory
+                            ? "block"
+                            : "none";
+
+                });
+
+                checkResults();
+
+            }
+        );
+
+
+
+        // CHECK SEARCH RESULTS
+
+        function checkResults() {
+
+            let visibleCars =
+                document.querySelectorAll(
+                    ".car-card:not([style*='display: none'])"
+                );
+
+            document.getElementById("noResults").style.display =
+                visibleCars.length === 0 ? "block" : "none";
+
+        }
+
+
+
+        // SHOW CAR DETAILS
+
+        function showDetails(name, description) {
+
+            document.getElementById("carName").textContent = name;
+
+            document.getElementById("carDescription").textContent =
+                description;
+
+            document.getElementById("carModal").style.display = "flex";
+
+        }
+
+
+
+        // CLOSE POPUP
+
+        function closeModal() {
+
+            document.getElementById("carModal").style.display = "none";
+
+        }
+
+
+
+        // CLOSE POPUP WHEN CLICKING OUTSIDE
+
+        window.addEventListener("click", function(event) {
+
+            let modal = document.getElementById("carModal");
+
+            if (event.target === modal) {
+
+                closeModal();
+
+            }
+
+        });
+
+
+
+        // CLOSE POPUP USING ESCAPE KEY
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                closeModal();
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+
 </html>

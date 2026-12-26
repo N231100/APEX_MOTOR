@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Models | APEX MOTORS</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0b;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #111;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d4af37;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 22px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #d4af37;
+        }
+        /* TEST DRIVE */
+        .nav-cta {
+            background: #d4af37;
+            color: black !important;
+            padding: 12px 20px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+
+        /* HERO */
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(
+                rgba(0,0,0,0.7),
+                rgba(0,0,0,0.9)
+            );
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #d4af37;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 17px;
+        }
+
+        /* MODELS */
+
+        .models-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 50px 8% 90px;
+        }
+
+        .car-card {
+            background: #181818;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid #292929;
+        }
+
+        .car-card:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+        }
+
+        .car-image {
+            overflow: hidden;
+        }
+
+        .car-image img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: 0.5s;
+            display: block;
+        }
+
+        .car-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .car-info {
+            padding: 25px;
+        }
+
+        .car-info h2 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .car-info p {
+            color: #aaa;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .car-button {
+            display: inline-block;
+            background: #d4af37;
+            color: black;
+            text-decoration: none;
+            padding: 12px 22px;
+            font-weight: bold;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .car-button:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            color: #888;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 950px) {
+
+            .models-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width: 600px) {
+
+            .models-container {
+                grid-template-columns: 1fr;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .navbar a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            APEX<span>MOTORS</span>
+        </div>
+
+        <div>
+
+            <a href="index.html">Home</a>
+           
+            <a href="models.html">Models</a>
+            <a href="contact.html">Contact</a>
+             <a href="aboutus.html">About</a>
+
+        </div>
+         <a href="contact.html" class="nav-cta">Test Drive</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <h1>OUR <span>COLLECTION</span></h1>
+
+        <p>
+            Discover extraordinary automobiles
+            engineered for performance, luxury and innovation.
+        </p>
+
+    </section>
+
+
+    <!-- CAR COLLECTION -->
+
+    <section class="models-container">
+
+
+        <!-- PORSCHE -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="imgs\911.jpg"
+                    alt="Porsche 911 Carrera"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>Porsche 911 Carrera</h2>
+
+                <p>
+                    A legendary sports car combining
+                    iconic design, precision engineering
+                    and exceptional performance.
+                </p>
+
+                <a
+                    href="https://www.porsche.com/middle-east/_india_/models/911/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MERCEDES -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="image\mazda.jpg.jfif"
+                    alt="Mercedes Benz S Class"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>Mercedes-Benz S-Class</h2>
+
+                <p>
+                    Experience premium comfort,
+                    sophisticated interiors and
+                    advanced automotive technology.
+                </p>
+
+                <a
+                    href="https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- RANGE ROVER -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="image\rr.jpg.jfif"
+                    alt="Range Rover Luxury SUV"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>Range Rover Autobiography</h2>
+
+                <p>
+                    A perfect combination of luxury,
+                    comfort, distinctive styling
+                    and all-terrain capability with
+                    your RR Autobiography.
+                    
+                </p>
+
+                <a
+                    href="https://www.rangerover.com/en-in/range-rover/gallery.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- TESLA -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="image\tesla.jpg.jfif"
+                    alt="Tesla Model S"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>Tesla Model S</h2>
+
+                <p>
+                    Discover electric performance
+                    with advanced technology,
+                    minimal design and instant acceleration.
+                </p>
+
+                <a
+                    href="https://www.tesla.com/models"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BMW -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="image\bmw.jpg.jfif"
+                    alt="BMW M4 Competition"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>BMW M4 Competition</h2>
+
+                <p>
+                    Experience motorsport-inspired
+                    engineering, aggressive styling
+                    and thrilling driving dynamics.
+                </p>
+
+                <a
+                    href="https://www.bmw.in/en/all-models/m-series/bmw-4-series-m-models/bmw-m4-coupe.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FERRARI -->
+
+        <div class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="image\ferari3.jpg.jfif"
+                    alt="Ferrari 296 GTB"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="car-info">
+
+                <h2>Ferrari 296 GTB</h2>
+
+                <p>
+                    Italian supercar excellence
+                    featuring breathtaking design,
+                    hybrid technology and extraordinary performance.
+                </p>
+
+                <a
+                    href="https://www.ferrari.com/en-EN/auto/296-gtb"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="car-button"
+                >
+                    EXPLORE MODEL
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 <span>APEX MOTORS</span>.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
